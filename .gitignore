@@ -1,0 +1,11 @@
+# runtime state and secrets - never commit
+transcripts/
+plans/
+site/finger.txt
+lan3.plan
+.env
+.env.tmp
+finger-paint.lock
+.venv/
+__pycache__/
+*.pyc

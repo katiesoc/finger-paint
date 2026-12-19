@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FINGER-PAINT :: LIVE</title>
+<link rel="icon" href="data:,">
+<style>
+  @font-face {
+    font-family: "VT323";
+    src: url("fonts/VT323-Regular.ttf") format("truetype");
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Press Start 2P";
+    src: url("fonts/PressStart2P-Regular.ttf") format("truetype");
+    font-display: swap;
+  }
+  html { background: #000; }
+  * { border-radius: 0 !important; box-shadow: none !important; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #000;
+    color: #fff;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+    font-family: "VT323", "Courier New", monospace;
+    font-size: 26px;
+    line-height: 1.15;
+    -webkit-font-smoothing: none;
+    font-smooth: never;
+    image-rendering: pixelated;
+  }
+  header {
+    flex: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 14px;
+    background: #000;
+    color: #fff;
+    border-bottom: 1px solid #fff;
+    font-family: "Press Start 2P", "Courier New", monospace;
+    font-size: 11px;
+    letter-spacing: 1px;
+    line-height: 1.4;
+  }
+  header a { color: #fff; text-decoration: none; border-bottom: 1px solid #fff; }
+  header a:hover { background: #fff; color: #000; }
+  header button {
+    font-family: "Press Start 2P", "Courier New", monospace;
+    font-size: 9px;
+    letter-spacing: 1px;
+    background: #000;
+    color: #fff;
+    border: 1px solid #fff;
+    padding: 4px 7px;
+    margin-left: 8px;
+    cursor: pointer;
+  }
+  header button:hover, header button:active { background: #fff; color: #000; }
+  nav#tabs {
+    flex: none;
+    display: flex;
+    gap: 8px;
+    padding: 8px 14px;
+    background: #000;
+    border-bottom: 1px solid #fff;
+  }
+  .tab {
+    font-family: "Press Start 2P", "Courier New", monospace;
+    font-size: 11px;
+    letter-spacing: 1px;
+    background: #000;
+    color: #fff;
+    border: 1px solid #fff;
+    padding: 8px 10px;
+    cursor: pointer;
+  }
+  .tab.active, .tab:hover { background: #fff; color: #000; }
+  #wrap {
+    flex: 1 1 auto;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 14px 16px 28px;
+    scrollbar-color: #fff #000;
+  }
+  #wrap::-webkit-scrollbar { width: 14px; }
+  #wrap::-webkit-scrollbar-track { background: #000; border-left: 1px solid #fff; }
+  #wrap::-webkit-scrollbar-thumb { background: #fff; }
+  pre#log {
+    margin: 0;
+    padding: 0;
+    color: #fff;
+    background: #000;
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  form#compose {
+    flex: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px 14px 12px;
+    background: #000;
+    border-top: 1px solid #fff;
+  }
+  form#compose[hidden] { display: none !important; }
+  #msg {
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 56px;
+    max-height: 30vh;
+    resize: vertical;
+    background: #000;
+    color: #fff;
+    border: 1px solid #fff;
+    padding: 8px;
+    outline: none;
+    font-family: inherit;
+    font-size: 24px;
+    line-height: 1.15;
+  }
+  #msg:focus { outline: 1px solid #fff; }
+  #composebar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-family: "Press Start 2P", "Courier New", monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+  #count { white-space: nowrap; }
+  #sendnote {
+    flex: 1 1 auto;
+    font-family: "VT323", "Courier New", monospace;
+    font-size: 20px;
+    letter-spacing: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  #send, #gentoken {
+    font-family: "Press Start 2P", "Courier New", monospace;
+    font-size: 11px;
+    letter-spacing: 1px;
+    background: #000;
+    color: #fff;
+    border: 1px solid #fff;
+    padding: 8px 12px;
+    cursor: pointer;
+  }
+  #send:hover, #send:active, #gentoken:hover, #gentoken:active { background: #fff; color: #000; }
+  #tokenbar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: "Press Start 2P", "Courier New", monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+  #tokennote {
+    flex: 1 1 auto;
+    font-family: "VT323", "Courier New", monospace;
+    font-size: 20px;
+    letter-spacing: 0;
+    overflow-wrap: anywhere;
+  }
+  /* the only motion on the page: the block cursor blinking */
+  .cursor { display: inline-block; animation: blink 1s steps(1, end) infinite; }
+  @keyframes blink { 0%, 50% { opacity: 1; } 50.01%, 100% { opacity: 0; } }
+</style>
+</head>
+<body>
+<header>
+  <span id="status">FINGER-PAINT :: LIVE</span>
+  <span><a href="finger.txt">/finger.txt</a><button id="resetdata" type="button" title="erase all runtime data and start over">RESET DATA</button></span>
+</header>
+<nav id="tabs">
+  <button id="tab-live" class="tab active" type="button">[LIVE]</button>
+  <button id="tab-lan3" class="tab" type="button">[LAN-3]</button>
+</nav>
+<div id="wrap">
+  <pre id="log"></pre>
+</div>
+<form id="compose" hidden>
+  <div id="tokenbar">
+    <button id="gentoken" type="button" title="generate a new LAN-3 token (the old one stops working)">GENERATE TOKEN</button>
+    <span id="tokennote">LAN-3 needs the shared token - paste it when asked, or generate a new one</span>
+  </div>
+  <textarea id="msg" maxlength="300" rows="2" placeholder="message as LAN-3 (max 300 chars) - Enter sends, Shift+Enter newline"></textarea>
+  <div id="composebar">
+    <span id="count">0/300</span>
+    <span id="sendnote"></span>
+    <button id="send" type="button">SEND</button>
+  </div>
+</form>
+<script>
+(function () {
+  "use strict";
+  var wrap = document.getElementById("wrap");
+  var log = document.getElementById("log");
+  var statusEl = document.getElementById("status");
+  var tabLive = document.getElementById("tab-live");
+  var tabLan3 = document.getElementById("tab-lan3");
+  var compose = document.getElementById("compose");
+  var box = document.getElementById("msg");
+  var countEl = document.getElementById("count");
+  var sendBtn = document.getElementById("send");
+  var sendNote = document.getElementById("sendnote");
+  var genTokenBtn = document.getElementById("gentoken");
+  var tokenNote = document.getElementById("tokennote");
+  var resetBtn = document.getElementById("resetdata");
+  var cursor = document.createElement("span");
+  cursor.className = "cursor";
+  cursor.textContent = "\u2588";
+  var lastText = null;
+  var POLL_MS = 5000;
+  var MAX_CHARS = 300;
+  var token = null;               // asked once, kept in memory only
+  var sending = false;
+  var timer = null;
+
+  function nearBottom() {
+    return wrap.scrollHeight - wrap.scrollTop - wrap.clientHeight < 48;
+  }
+
+  function show(text) {
+    var stick = lastText === null || nearBottom();
+    lastText = text;
+    log.textContent = text.replace(/\n+$/, "");
+    log.appendChild(cursor);
+    if (stick) wrap.scrollTop = wrap.scrollHeight;
+  }
+
+  function stampNow() {
+    var d = new Date();
+    function p(n) { return (n < 10 ? "0" : "") + n; }
+    return d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate()) + " " +
+           p(d.getHours()) + ":" + p(d.getMinutes()) + ":" + p(d.getSeconds());
+  }
+
+  function schedule(ms) {
+    if (timer !== null) clearTimeout(timer);
+    timer = setTimeout(tick, ms);
+  }
+
+  function refreshNow() {
+    if (timer !== null) { clearTimeout(timer); timer = null; }
+    tick();
+  }
+
+  function tick() {
+    timer = null;
+    fetch("finger.txt", { cache: "no-store" })
+      .then(function (resp) {
+        if (!resp.ok) throw new Error("HTTP " + resp.status);
+        return resp.text();
+      })
+      .then(function (text) {
+        statusEl.textContent = "FINGER-PAINT :: LIVE";
+        if (text !== lastText) show(text);
+      })
+      .catch(function () {
+        statusEl.textContent = "FINGER-PAINT :: OFFLINE";
+      })
+      .then(function () {
+        schedule(POLL_MS);
+      });
+  }
+
+  function selectTab(which) {
+    var lan3 = which === "lan3";
+    tabLive.className = "tab" + (lan3 ? "" : " active");
+    tabLan3.className = "tab" + (lan3 ? " active" : "");
+    compose.hidden = !lan3;
+    if (lan3) box.focus();
+  }
+
+  function updateCount() {
+    if (box.value.length > MAX_CHARS) box.value = box.value.slice(0, MAX_CHARS);
+    countEl.textContent = box.value.length + "/" + MAX_CHARS;
+  }
+
+  function getToken() {
+    if (token === null) {
+      var t = window.prompt("LAN-3 token:");
+      if (t === null) return null;
+      token = t.trim();
+    }
+    return token;
+  }
+
+  function postJSON(path, payload) {
+    return fetch(path, {
+      method: "POST",
+      cache: "no-store",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload || {})
+    }).then(function (resp) {
+      return resp.json().catch(function () { return {}; }).then(function (data) {
+        if (resp.ok) return data;
+        var err = new Error(data.error || ("HTTP " + resp.status));
+        err.status = resp.status;
+        err.data = data;
+        throw err;
+      });
+    });
+  }
+
+  function generateToken() {
+    if (token !== null && !window.confirm(
+        "Generate a new LAN-3 token? The current token stops working everywhere.")) return;
+    tokenNote.textContent = "generating...";
+    postJSON("lan3-token", {})
+      .then(function (data) {
+        token = data.token || null;      // kept in memory only, used for the next send
+        tokenNote.textContent = "new token: " + (token || "?") +
+          (data.saved === false ? "  (not saved to .env)" : "  (saved to .env)");
+        box.focus();
+      })
+      .catch(function (err) {
+        tokenNote.textContent = "token generation failed: " + (err.message || err);
+      });
+  }
+
+  function resetData() {
+    if (!window.confirm(
+        "Erase ALL data (plans, transcripts, LAN-3 log, spectator log) and start over?")) return;
+    statusEl.textContent = "FINGER-PAINT :: RESETTING";
+    postJSON("reset", { confirm: true })
+      .then(function () {
+        lastText = null;                 // fresh session: re-render and scroll to the new log
+        statusEl.textContent = "FINGER-PAINT :: RESETTING";
+        schedule(2000);                  // the server restarts with a clean slate
+      })
+      .catch(function (err) {
+        statusEl.textContent = "FINGER-PAINT :: LIVE";
+        window.alert("reset failed: " + (err.message || err));
+      });
+  }
+
+  function send() {
+    if (sending) return;
+    var text = box.value.replace(/\r/g, "").trim();
+    if (!text) { sendNote.textContent = "nothing to send"; return; }
+    if (text.length > MAX_CHARS) { sendNote.textContent = "too long (max " + MAX_CHARS + " chars)"; return; }
+    var tok = getToken();
+    if (tok === null || tok === "") { sendNote.textContent = "LAN-3 token required"; return; }
+    sending = true;
+    sendNote.textContent = "sending...";
+    var stamp = stampNow();
+    var base = lastText === null ? "" : lastText;
+    if (base && !/\n\n$/.test(base)) base += "\n\n";
+    // instant: my message appears in the log right away as "[time] LAN-3:"
+    show(base + "[" + stamp + "] LAN-3:\n" + text + "\n\n");
+    box.value = "";
+    updateCount();
+    fetch("lan3", {
+      method: "POST",
+      cache: "no-store",
+      headers: { "Content-Type": "application/json", "X-LAN3-Token": tok },
+      body: JSON.stringify({ text: text })
+    })
+      .then(function (resp) {
+        return resp.json().catch(function () { return {}; }).then(function (data) {
+          if (resp.ok) return data;
+          var err = new Error(data.error || ("HTTP " + resp.status));
+          err.status = resp.status;
+          err.data = data;
+          throw err;
+        });
+      })
+      .then(function (data) {
+        sendNote.textContent = "sent " + (data.time || stamp);
+      })
+      .catch(function (err) {
+        if (err.status === 401) {
+          token = null;
+          sendNote.textContent = "bad token - press SEND to enter it again, or GENERATE TOKEN";
+          tokenNote.textContent = "token rejected - press SEND to enter it again, or GENERATE TOKEN";
+        } else if (err.status === 429) {
+          sendNote.textContent = "rate limited - wait " + ((err.data && err.data.retry_after) || 5) + "s";
+        } else {
+          sendNote.textContent = err.message || "send failed";
+        }
+        refreshNow();               // drop the optimistic line, show the real server log
+      })
+      .then(function () {
+        sending = false;
+      });
+  }
+
+  tabLive.addEventListener("click", function () { selectTab("live"); });
+  tabLan3.addEventListener("click", function () { selectTab("lan3"); });
+  sendBtn.addEventListener("click", send);
+  genTokenBtn.addEventListener("click", generateToken);
+  resetBtn.addEventListener("click", resetData);
+  box.addEventListener("input", updateCount);
+  box.addEventListener("keydown", function (e) {
+    if (e.key === "Enter" && !e.shiftKey && !e.isComposing) {
+      e.preventDefault();
+      send();
+    }
+  });
+
+  updateCount();
+  selectTab("live");
+  tick();
+})();
+</script>
+</body>
+</html>
