@@ -9,3 +9,7 @@ finger-paint.lock
 .venv/
 __pycache__/
 *.pyc
+study/*.so
+*.pcap
+*.pid
+*.lock

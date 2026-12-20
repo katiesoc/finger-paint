@@ -20,10 +20,9 @@ if [ -f "$ENV_FILE" ]; then
     fi
 fi
 if [ -z "$OLD_IP" ]; then
-    OLD_IP="$(hostname -I 2>/dev/null | awk '{print $1}')"
-    [ -n "$OLD_IP" ] || OLD_IP="192.168.0.7"
+    OLD_IP="127.0.0.1"
 fi
-[ -n "$OLD_MODEL" ] || OLD_MODEL="deepseek-v4-flash"
+[ -n "$OLD_MODEL" ] || OLD_MODEL="auto"
 [ -n "$OLD_PREMISE" ] || OLD_PREMISE="chat"
 
 echo "finger-paint setup"
@@ -46,12 +45,12 @@ if [ -z "$API_KEY" ]; then
 fi
 
 # --- LAN IP for the viewer ---------------------------------------------------
-printf 'LAN IP for the viewer [%s]: ' "$OLD_IP"
+printf 'Viewer bind IP (127.0.0.1 = local only; use a LAN IP to expose it on the LAN) [%s]: ' "$OLD_IP"
 read -r LAN_IP
 [ -n "$LAN_IP" ] || LAN_IP="$OLD_IP"
 
 # --- model -------------------------------------------------------------------
-printf 'Model [%s]: ' "$OLD_MODEL"
+printf 'Model (auto = pick from /models, preferring deepseek-flash) [%s]: ' "$OLD_MODEL"
 read -r MODEL
 [ -n "$MODEL" ] || MODEL="$OLD_MODEL"
 

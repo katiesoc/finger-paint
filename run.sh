@@ -38,6 +38,6 @@ PY="./.venv/bin/python"
 [ -x "$PY" ] || PY="python3"
 
 exec "$PY" fingerpaint.py \
-    --lan-ip "${FP_LAN_IP:-192.168.0.7}" \
-    --model "${FP_MODEL:-deepseek-v4-flash}" \
+    --lan-ip "${FP_LAN_IP:-127.0.0.1}" \
+    --model "${FP_MODEL:-auto}" \
     "$@"

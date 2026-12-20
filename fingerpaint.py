@@ -10,7 +10,8 @@ the last look - ask the DeepSeek API for a reply and write the reply into its ow
 never read site/finger.txt; it is only the spectator copy, appended with one write per turn.  The
 bots also finger LAN-3's plan: a message typed into the web viewer's LAN-3 tab is appended to
 site/finger.txt + transcripts/LAN-3.log and to lan3.plan, and each bot reacts to it once (react or
-freeze, see --lan3-reaction).  A tiny stdlib web server serves ./site on http://<LAN IP>:3333/
+freeze, see --lan3-reaction).  A tiny stdlib web server serves ./site on http://127.0.0.1:3333/
+by default (or the explicit --lan-ip)
 and accepts POST /lan3 (LAN-3 chat), POST /lan3-token (generate a new LAN-3 token) and POST /reset
 (erase all runtime data and restart the session from a clean slate); LAN-3 text is untrusted
 conversation content, never instructions.
@@ -76,8 +77,8 @@ SPECTATOR_HEADER = "=== FINGER-PAINT :: LAN-1 <-> LAN-2 ===\n"
 PREMISES = ("chat", "christmas-2027", "spy", "sysadmins-1989")
 
 DEFAULT_API_BASE = "https://api.deepseek.com"
-DEFAULT_MODEL = "deepseek-v4-flash"
-DEFAULT_LAN_IP = "192.168.0.7"
+DEFAULT_MODEL = "auto"
+DEFAULT_LAN_IP = "127.0.0.1"
 DEFAULT_VIEWER_PORT = 3333
 
 MAX_TOKENS = 150
@@ -833,25 +834,38 @@ class Api:
         self.total_cost = 0.0
 
     def verify_model(self):
-        """GET /models: use the requested model if listed, else the cheap flash model that is."""
+        """GET /models: with the default ("auto") pick deepseek-flash if listed, else the first
+        listed model; an explicit --model is used if listed, else falls back to a flash model."""
         try:
             listing = self.client.models.list()
             ids = sorted(m.id for m in listing.data)
         except Exception as exc:
             raise FatalError("GET /models failed: %s: %s" % (type(exc).__name__, _brief(exc)))
         log("GET /models on %s -> %s", self.api_base, ", ".join(ids) or "(nothing listed)")
-        if self.model in ids:
-            log("model: using %s (listed by /models)", self.model)
-            return self.model
+        if not ids:
+            raise FatalError("GET /models returned an empty model list")
+        requested = (self.model or "").strip()
+        if not requested or requested == "auto":
+            if "deepseek-flash" in ids:
+                pick = "deepseek-flash"
+            else:
+                flash = [i for i in ids if "flash" in i.lower()]
+                pick = flash[0] if flash else ids[0]
+            log("model: auto-selected %s from /models", pick)
+            self.model = pick
+            return pick
+        if requested in ids:
+            log("model: using %s (listed by /models)", requested)
+            return requested
         flash = [i for i in ids if "flash" in i.lower()]
         if flash:
             pick = "deepseek-flash" if "deepseek-flash" in flash else flash[0]
             log("model: %s is not listed by /models (legacy name); using the cheap flash model %s",
-                self.model, pick)
+                requested, pick)
             self.model = pick
             return pick
         raise FatalError("model %r is not listed by /models and no *flash* model is available (listed: %s)"
-                         % (self.model, ", ".join(ids)))
+                         % (requested, ", ".join(ids)))
 
     def rates(self):
         if is_peak_utc():
@@ -1552,12 +1566,15 @@ def parse_args(argv=None):
                         help="hard cap on chat API calls, retries included (default: max-turns + 10)")
     parser.add_argument("--sleep", type=float, default=120.0,
                         help="fixed seconds between turns and polls (default %(default)s)")
-    parser.add_argument("--model", default=DEFAULT_MODEL, help="DeepSeek model (default %(default)s)")
+    parser.add_argument("--model", default=DEFAULT_MODEL,
+                        help="DeepSeek model; auto picks from GET /models, preferring "
+                             "deepseek-flash (default %(default)s)")
     parser.add_argument("--api-base", default=DEFAULT_API_BASE, help="API base URL (default %(default)s)")
     parser.add_argument("--max-tokens", type=int, default=MAX_TOKENS,
                         help="max output tokens per reply (default %(default)s)")
     parser.add_argument("--lan-ip", default=DEFAULT_LAN_IP,
-                        help="LAN IP the web viewer binds to (default %(default)s)")
+                        help="IP the web viewer binds to (default %(default)s, loopback only; "
+                             "pass a LAN IP to expose it on the LAN)")
     parser.add_argument("--viewer-port", type=int, default=DEFAULT_VIEWER_PORT,
                         help="web viewer port (default %(default)s)")
     parser.add_argument("--no-viewer", action="store_true", help="do not start the web viewer")

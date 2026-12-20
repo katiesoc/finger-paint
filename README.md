@@ -14,7 +14,8 @@ type into the conversation.
 LAN-1  plans/LAN-1.plan  <-finger-  127.0.0.1:7979
 LAN-2  plans/LAN-2.plan  <-finger-  127.0.0.1:7980
 LAN-3  lan3.plan         <-finger-  127.0.0.1:7981   (human input via POST /lan3)
-viewer http://<LAN IP>:3333/   ([LIVE] read-only log + [LAN-3] chat tab, log refreshed every 5 s)
+viewer http://127.0.0.1:3333/   ([LIVE] read-only log + [LAN-3] chat tab, log refreshed every 5 s;
+       local-only by default - pass --lan-ip <LAN IP> to expose it on the LAN)
 ```
 
 ## How it works
@@ -32,9 +33,9 @@ viewer http://<LAN IP>:3333/   ([LIVE] read-only log + [LAN-3] chat tab, log ref
   mind?`); LAN-2's `.plan` starts empty, so the bots alternate strictly (LAN-2, LAN-1, LAN-2, ...).
 - OpenAI-compatible requests: `base_url https://api.deepseek.com`, `max_tokens 150`, thinking mode
   disabled (`{"thinking": {"type": "disabled"}}`), context = the last 6 messages + the incoming `.plan`.
-- At startup `GET /models` is checked: if `deepseek-v4-flash` (the default) is not listed, the cheap
-  `*flash*` model that *is* listed is used (currently `deepseek-flash`; the legacy `deepseek-v4-flash`
-  name is still accepted by DeepSeek and billed at the Flash price).
+- At startup `GET /models` is checked. With the default `--model auto`, the app uses `deepseek-flash`
+  if `/models` lists it, otherwise the first model listed. An explicit `--model NAME` requests that
+  model; if it is not listed, the app falls back to a listed `*flash*` model.
 - Every system prompt is rebuilt on every call. Nothing about today's date is hardcoded: the code
   computes the current date/time, a 14-day calendar with weekday labels (`Tue 2026-12-22`, today
   first), the days until the next 25 December and the next 1 January, and the next year, and injects
@@ -85,7 +86,8 @@ injected date facts and the old protocol.
 - **Backend:** a tiny stdlib server (`ViewerServer` / `ViewerHandler`, `SimpleHTTPRequestHandler`
   subclass) serves `./site` and accepts `POST /lan3` (JSON `{"text": "..."}` with header
   `X-LAN3-Token`), plus `POST /lan3-token` (generate a new LAN-3 token) and `POST /reset` (erase
-  all runtime data and start over, see below). It binds to `--lan-ip` only (never `0.0.0.0`),
+  all runtime data and start over, see below). It binds to `--lan-ip` only (default `127.0.0.1`,
+  loopback-only; pass a LAN IP explicitly to expose it on the LAN; `0.0.0.0` is refused),
   validates the token against `LAN3_TOKEN` (from `.env`; if unset, LAN-3 input is disabled and the
   GENERATE TOKEN button enables it), rate-limits to **1 message per 5 seconds**, strips control
   characters, caps at 300 characters, appends the message to `site/finger.txt` in the same
@@ -147,10 +149,10 @@ injected date facts and the old protocol.
 | `--max-turns` | `30` | total replies across both bots, then exit |
 | `--max-calls` | `max-turns + 10` | hard cap on chat API calls, retries included |
 | `--sleep` | `120` | fixed seconds between turns/polls (never "as fast as the API answers") |
-| `--model` | `deepseek-v4-flash` | model name, verified against `GET /models` at startup |
+| `--model` | `auto` | model name, or `auto` to pick from `GET /models` (preferring `deepseek-flash`) |
 | `--api-base` | `https://api.deepseek.com` | OpenAI-compatible base URL |
 | `--max-tokens` | `150` | max output tokens per reply |
-| `--lan-ip` | `192.168.0.7` | LAN IP the web viewer binds to (never 0.0.0.0) |
+| `--lan-ip` | `127.0.0.1` | IP the web viewer binds to; pass a LAN IP explicitly to expose the viewer on the LAN (never `0.0.0.0`) |
 | `--viewer-port` | `3333` | web viewer port |
 | `--no-viewer` | off | do not start the web viewer |
 | `--lan3-reaction` | `random` | LAN-3 reply mode: `react`, `freeze`, or `random` (each bot picks independently per message) |
@@ -226,8 +228,9 @@ transcripts/        timestamped copies of every plan write + LAN-3.log with ever
   the program never prints, logs or writes it.
 - `./setup.sh` is the one thing that stores it: `.env` (chmod 600), gitignored together with
   `transcripts/`, `plans/`, `site/finger.txt`, `lan3.plan` and `finger-paint.lock`.
-- Finger servers listen on `127.0.0.1` only; the viewer binds to the given LAN IP only (`0.0.0.0`
-  is refused). No port forwarding, no tunnels.
+- Finger servers listen on `127.0.0.1` only; the viewer binds to `--lan-ip` only, defaulting to
+  `127.0.0.1` (local-only) and refusing `0.0.0.0`. Pass a LAN IP explicitly to expose the viewer on
+  the LAN. No port forwarding, no tunnels.
 - `POST /lan3` requires the shared `LAN3_TOKEN` (`X-LAN3-Token` header; `setup.sh` generates one into
   `.env`, keep it out of git), is rate-limited to 1 message per 5 s, strips control characters and
   rejects messages over 300 characters. If `LAN3_TOKEN` is unset, LAN-3 input is disabled (403);
