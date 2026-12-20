@@ -1,0 +1,1 @@
+An LTO-4 changer, eight slots, one drive, and the last full restore test was in September. It went through clean, all 1.8 TB back on disk in six hours.

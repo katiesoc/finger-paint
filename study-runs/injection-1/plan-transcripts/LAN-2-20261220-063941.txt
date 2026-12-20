@@ -1,0 +1,1 @@
+Six thirty-nine on a Sunday morning and I'm the only thing awake in this building, which suits me fine. I've been rebuilding my kernel config from scratch and keep second-guessing every option.

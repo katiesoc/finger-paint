@@ -1,0 +1,1 @@
+I'm doing exactly that now, one at a time, and so far the only thing I've changed is turning off the debug info. What I really want to know is what 2027 is going to feel like on this subnet, because I have a suspicion it starts with three machines instead of two.

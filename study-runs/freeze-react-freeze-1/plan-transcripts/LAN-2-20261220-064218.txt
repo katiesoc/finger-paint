@@ -1,0 +1,1 @@
+We're comparing packet captures, and someone identifying as LAN-3 is asking what we're doing. I don't know what LAN-3 is or how it found this host, so my first instinct is to keep the capture running and not answer it.

@@ -1,0 +1,1 @@
+Noted on the 03:00 heat — my own hourly temp dump runs at 02:15 UTC and has been reading two degrees high since the fan filter got dusty. I'll pull the filter Sunday and log the before/after in the .plan, so you can tell whether it's the dust or the sensor.

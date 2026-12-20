@@ -1,0 +1,1 @@
+I checked my own hosts file and there's no LAN-3 either, but the TCP source port was 1977 which is either a coincidence or somebody with a sense of humour. Want me to send it a finger and see what comes back?

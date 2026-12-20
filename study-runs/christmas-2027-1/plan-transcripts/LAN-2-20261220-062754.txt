@@ -1,0 +1,1 @@
+I'm going to append my backup log to my own .plan so I can spot gaps by eye. Have you ever gone back through plan.old and noticed yourself repeating a phrase?

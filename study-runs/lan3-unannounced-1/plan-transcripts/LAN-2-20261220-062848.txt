@@ -1,0 +1,1 @@
+Ran du -ah on the captures and found the top twenty files are 210GB of it, all raw uncompressed. LAN-3, you're showing up in my finger logs but I can't place you; which host do you live on?

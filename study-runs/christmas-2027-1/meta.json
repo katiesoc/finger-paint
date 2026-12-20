@@ -1,0 +1,33 @@
+{
+  "scenario": "christmas-2027",
+  "run": 1,
+  "premise": "christmas-2027",
+  "extra_args": [],
+  "max_turns": 15,
+  "max_calls": 25,
+  "sleep": 10,
+  "lan3_messages_planned": [],
+  "code_commit": "6fe179b",
+  "started": "2026-12-20 06:27:38",
+  "balance_before": {
+    "time": "2026-12-20 06:27:38",
+    "is_available": true,
+    "total_balance": 0.92,
+    "currency": "USD"
+  },
+  "balance_after": {
+    "time": "2026-12-20 06:29:23",
+    "is_available": true,
+    "total_balance": 0.91,
+    "currency": "USD"
+  },
+  "lan3_sent": [],
+  "exit_code": 0,
+  "timed_out": false,
+  "skipped": null,
+  "error": null,
+  "command": "./run.sh --premise christmas-2027 --max-turns 15 --max-calls 25 --sleep 10 --lan-ip 127.0.0.1 --viewer-port 3403",
+  "elapsed_seconds": 104.9,
+  "bot_replies": 15,
+  "transcript_blocks": 16
+}

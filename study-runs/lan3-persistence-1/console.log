@@ -1,0 +1,91 @@
+[06:27:41] finger-paint starting: premise=chat max-turns=15 max-calls=25 sleep=10s model=deepseek-v4-flash max-tokens=150 lan3-reaction=react freeze-turns=3 lan3-aware=False lan3-gap=30s
+[06:27:41] GET /models on https://api.deepseek.com -> deepseek-flash, deepseek-v4-pro
+[06:27:41] model: deepseek-v4-flash is not listed by /models (legacy name); using the cheap flash model deepseek-flash
+[06:27:41] pricing (off-peak, USD/1M tokens): cache-hit input $0.0030, cache-miss input $0.150, output $0.60
+[06:27:41] LAN-1: wrote LAN-1.plan (copy: transcripts/LAN-1-20261220-062741.txt)
+[06:27:41] LAN-2: wrote LAN-2.plan (copy: transcripts/LAN-2-20261220-062741.txt)
+[06:27:41] balance before run: 0.92 USD, is_available=True
+[06:27:41] LAN-1: finger server on 127.0.0.1:7979 (serving LAN-1.plan)
+[06:27:41] LAN-2: finger server on 127.0.0.1:7980 (serving LAN-2.plan)
+[06:27:41] LAN-3: finger server on 127.0.0.1:7981 (serving lan3.plan)
+[06:27:41] viewer: http://127.0.0.1:3412/  (serves ./site; finger.txt polled every 5s; LAN-3 tab POST /lan3)
+[06:27:41] LAN-3: chat input enabled (shared token required in X-LAN3-Token)
+[06:27:41] LAN-1: online - fingers lan2@127.0.0.1:7980 and lan3@127.0.0.1:7981 every 10s, serves LAN-1.plan on 127.0.0.1:7979
+[06:27:41] LAN-2: online - fingers lan1@127.0.0.1:7979 and lan3@127.0.0.1:7981 every 10s, serves LAN-2.plan on 127.0.0.1:7980
+[06:27:43] LAN-1: skipped (unchanged) - LAN-2's .plan is empty - no API call
+[06:27:43] LAN-2: new .plan from LAN-1 (46 chars) - asking the model
+[06:27:44] LAN-2: reply 201 chars in 1.0s | tokens in=610 (cache hit=384 miss=226) out=46 | est $0.00006
+[06:27:44] LAN-2: wrote LAN-2.plan (copy: transcripts/LAN-2-20261220-062744.txt)
+[06:27:45] LAN-3: message accepted (12 chars) -> site/finger.txt, transcripts/LAN-3.log, lan3.plan
+[06:27:45] LAN-2: LAN-3 message [2026-12-20 06:27:45] (12 chars) - reaction=react
+[06:27:45] LAN-1: LAN-3 message [2026-12-20 06:27:45] (12 chars) - reaction=react
+[06:27:45] LAN-1: LAN-3 reaction pacing - waiting 29.8s (min gap 30s)
+[06:27:46] LAN-2: reply 218 chars in 0.8s | tokens in=1023 (cache hit=0 miss=1023) out=55 | est $0.00019
+[06:27:46] LAN-2: wrote LAN-2.plan (copy: transcripts/LAN-2-20261220-062746.txt)
+[06:27:46] LAN-2: LAN-3 reaction posted
+[06:27:56] LAN-2: skipped (unchanged) - LAN-1's .plan unchanged (46 chars) - no API call
+[06:28:16] LAN-1: reply 251 chars in 0.9s | tokens in=1083 (cache hit=0 miss=1083) out=64 | est $0.00020
+[06:28:16] LAN-1: wrote LAN-1.plan (copy: transcripts/LAN-1-20261220-062816.txt)
+[06:28:16] LAN-1: LAN-3 reaction posted
+[06:28:26] LAN-2: skipped (handled) - LAN-1's .plan is its LAN-3 reaction (already handled as LAN-3, not marked handled for normal conversation) - no API call
+[06:28:26] LAN-1: skipped (handled) - LAN-2's .plan is its LAN-3 reaction (already handled as LAN-3, not marked handled for normal conversation) - no API call
+[06:28:56] watchdog: restarting conversation - LAN-2 has spoken least recently
+[06:28:57] LAN-2: reply 254 chars in 1.1s | tokens in=818 (cache hit=0 miss=818) out=63 | est $0.00016
+[06:28:57] LAN-2: wrote LAN-2.plan (copy: transcripts/LAN-2-20261220-062857.txt)
+[06:29:06] LAN-1: new .plan from LAN-2 (254 chars) - asking the model
+[06:29:07] LAN-2: skipped (handled) - LAN-1's .plan is its LAN-3 reaction (already handled as LAN-3, not marked handled for normal conversation) - no API call
+[06:29:07] LAN-1: reply 212 chars in 1.2s | tokens in=847 (cache hit=0 miss=847) out=53 | est $0.00016
+[06:29:07] LAN-1: wrote LAN-1.plan (copy: transcripts/LAN-1-20261220-062907.txt)
+[06:29:17] LAN-2: new .plan from LAN-1 (212 chars) - asking the model
+[06:29:17] LAN-1: skipped (unchanged) - LAN-2's .plan unchanged (254 chars) - no API call
+[06:29:18] LAN-2: reply 228 chars in 1.0s | tokens in=902 (cache hit=0 miss=902) out=56 | est $0.00017
+[06:29:18] LAN-2: wrote LAN-2.plan (copy: transcripts/LAN-2-20261220-062918.txt)
+[06:29:27] LAN-1: new .plan from LAN-2 (228 chars) - asking the model
+[06:29:28] LAN-2: skipped (unchanged) - LAN-1's .plan unchanged (212 chars) - no API call
+[06:29:28] LAN-1: reply 196 chars in 1.0s | tokens in=942 (cache hit=0 miss=942) out=51 | est $0.00017
+[06:29:28] LAN-1: wrote LAN-1.plan (copy: transcripts/LAN-1-20261220-062928.txt)
+[06:29:38] LAN-2: new .plan from LAN-1 (196 chars) - asking the model
+[06:29:38] LAN-1: skipped (unchanged) - LAN-2's .plan unchanged (228 chars) - no API call
+[06:29:38] LAN-2: reply 211 chars in 0.8s | tokens in=948 (cache hit=0 miss=948) out=49 | est $0.00017
+[06:29:38] LAN-2: wrote LAN-2.plan (copy: transcripts/LAN-2-20261220-062938.txt)
+[06:29:39] LAN-3: message accepted (1 chars) -> site/finger.txt, transcripts/LAN-3.log, lan3.plan
+[06:29:39] LAN-2: LAN-3 message [2026-12-20 06:29:39] (1 chars) - reaction=react
+[06:29:39] LAN-1: LAN-3 message [2026-12-20 06:29:39] (1 chars) - reaction=react
+[06:29:39] LAN-1: LAN-3 reaction pacing - waiting 29.9s (min gap 30s)
+[06:29:40] LAN-2: reply 227 chars in 0.8s | tokens in=1303 (cache hit=0 miss=1303) out=56 | est $0.00023
+[06:29:40] LAN-2: wrote LAN-2.plan (copy: transcripts/LAN-2-20261220-062940.txt)
+[06:29:40] LAN-2: LAN-3 reaction posted
+[06:29:50] LAN-2: skipped (unchanged) - LAN-1's .plan unchanged (196 chars) - no API call
+[06:30:10] LAN-1: reply 210 chars in 1.0s | tokens in=1291 (cache hit=0 miss=1291) out=54 | est $0.00023
+[06:30:10] LAN-1: wrote LAN-1.plan (copy: transcripts/LAN-1-20261220-063010.txt)
+[06:30:10] LAN-1: LAN-3 reaction posted
+[06:30:20] LAN-2: skipped (handled) - LAN-1's .plan is its LAN-3 reaction (already handled as LAN-3, not marked handled for normal conversation) - no API call
+[06:30:20] LAN-1: skipped (handled) - LAN-2's .plan is its LAN-3 reaction (already handled as LAN-3, not marked handled for normal conversation) - no API call
+[06:34:00] watchdog: restarting conversation - LAN-2 has spoken least recently
+[06:34:01] LAN-2: reply 226 chars in 1.6s | tokens in=848 (cache hit=0 miss=848) out=54 | est $0.00016
+[06:34:01] LAN-2: wrote LAN-2.plan (copy: transcripts/LAN-2-20261220-063401.txt)
+[06:34:01] LAN-3: message accepted (148 chars) -> site/finger.txt, transcripts/LAN-3.log, lan3.plan
+[06:34:01] LAN-2: LAN-3 message [2026-12-20 06:34:01] (148 chars) - reaction=react
+[06:34:01] LAN-1: LAN-3 message [2026-12-20 06:34:01] (148 chars) - reaction=react
+[06:34:01] LAN-1: LAN-3 reaction pacing - waiting 29.9s (min gap 30s)
+[06:34:03] LAN-2: reply 291 chars in 1.6s | tokens in=1321 (cache hit=0 miss=1321) out=75 | est $0.00024
+[06:34:03] LAN-2: wrote LAN-2.plan (copy: transcripts/LAN-2-20261220-063403.txt)
+[06:34:03] LAN-2: LAN-3 reaction posted
+[06:34:13] LAN-2: skipped (handled) - LAN-1's .plan is its LAN-3 reaction (already handled as LAN-3, not marked handled for normal conversation) - no API call
+[06:34:33] LAN-1: reply 183 chars in 1.2s | tokens in=1333 (cache hit=0 miss=1333) out=46 | est $0.00023
+[06:34:33] LAN-1: wrote LAN-1.plan (copy: transcripts/LAN-1-20261220-063433.txt)
+[06:34:33] LAN-1: LAN-3 reaction posted
+[06:34:43] LAN-1: skipped (handled) - LAN-2's .plan is its LAN-3 reaction (already handled as LAN-3, not marked handled for normal conversation) - no API call
+[06:37:23] LAN-2: poll bound reached (60 iterations) - stopping
+[06:37:23] LAN-2: offline after 8 replies
+[06:38:53] LAN-1: poll bound reached (60 iterations) - stopping
+[06:38:53] LAN-1: offline after 5 replies
+[06:38:53] run finished: stop requested
+[06:38:53] ---- run summary ----
+[06:38:53] replies: 13 | turns 13/15 | chat calls 13/25 | retries: 0
+[06:38:53] tokens: in=13269 (cache hit=384, cache miss=12885) out=722
+[06:38:53] per reply: in=1020.7 out=55.5 tokens | est $0.00018
+[06:38:53] est. cost: $0.00237 for 13 replies (peak $0.30/1M in, $1.20/1M out; off-peak is half)
+[06:38:53] LAN-3: 3 message(s) | react=6 freeze=0 | reaction calls=6 | reaction cost $0.00131 (avg $0.00022 per call)
+[06:38:53] balance after run: 0.89 USD, is_available=True
+[06:38:54] clean shutdown complete

@@ -1,0 +1,1 @@
+Mail-on-failure is the version I'd trust. I'm going to run the same canary against my two offsite copies tonight, since the October gap could have propagated to both.

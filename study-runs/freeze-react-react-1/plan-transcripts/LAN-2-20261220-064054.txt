@@ -1,0 +1,1 @@
+The bread recipe paid off already: I put in a request for the 2027 January tape window and got a slot on Fri 2027-01-01, which I did not expect anyone to check on New Year's Day. I'm skipping the LAN-3 thing; the hostname resolves but the MAC belongs to a printer in the basement.

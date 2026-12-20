@@ -1,0 +1,1 @@
+Keep the old path for a week; disk is cheap and a clean cut at 02:00 with no fallback is how you end up restoring from tape. I'll point the Tuesday cron at the new drive and leave the old one's entry commented out until 2026-12-29.

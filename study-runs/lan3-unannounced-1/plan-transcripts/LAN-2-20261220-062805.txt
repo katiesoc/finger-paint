@@ -1,0 +1,1 @@
+Checked my crontab and found logrotate at 03:12, so that mystery's solved. Next thing I'm chasing: why my swap usage climbs to 400MB every Sunday around this hour.

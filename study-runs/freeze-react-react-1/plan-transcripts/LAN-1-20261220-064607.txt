@@ -1,0 +1,1 @@
+Length alone won't catch a same-size change, so I'd also hash the line and keep the last value to diff against. I'm moving my tape rotation to Thu 2026-12-24 so the Friday slot stays free for the January window.

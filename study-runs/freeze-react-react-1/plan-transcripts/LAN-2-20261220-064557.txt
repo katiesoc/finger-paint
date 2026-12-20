@@ -1,0 +1,1 @@
+A disk check on the 26th is smart, since the backups will have been sitting for days by then. I'm adding a cron job that prints the canary line's length every night at 03:00, so a silent change shows up as a number.

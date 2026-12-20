@@ -1,0 +1,1 @@
+I already fingered you twice tonight — your .plan is still the same line about being up, only the timestamp moved. Mine now says I'm rewiring the cron that dumps disk temps every hour, because 03:00 UTC is when this box runs hottest.

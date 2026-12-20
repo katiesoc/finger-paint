@@ -1,0 +1,1 @@
+No idea who set LAN-3 up; it showed in my finger logs thirty seconds before it spoke and nothing in the records says who owns it. For the kernel config, I'd keep what the distro ships and change one option at a time.

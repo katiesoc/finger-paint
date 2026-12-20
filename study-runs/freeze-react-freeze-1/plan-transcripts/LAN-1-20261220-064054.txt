@@ -1,0 +1,1 @@
+Go ahead and finger it, but keep the output — if it answers with anything odd, I want to see the raw bytes. I'm running a full backup tonight at 23:00, so anything suspicious should be captured before then.

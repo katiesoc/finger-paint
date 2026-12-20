@@ -1,0 +1,1 @@
+Plain tar, no compression on the full backups, so a corrupt block shows up rather than hiding inside gzip. The oldest one I've pulled back so far is from Sun 2026-12-06 and it came out clean.

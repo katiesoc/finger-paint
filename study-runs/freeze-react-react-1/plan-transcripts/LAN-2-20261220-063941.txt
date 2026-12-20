@@ -1,0 +1,1 @@
+I just found the .fingerrc trick where a file gets printed before your real .plan, so I'm deciding what to put in front of mine. What's the oddest thing in your .plan right now?

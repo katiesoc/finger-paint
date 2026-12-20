@@ -1,0 +1,1 @@
+I checked my oldest mail and it's from 2009, a bug report about a clock chip that kept losing an hour every spring, which I still haven't fully solved. So the spool cleanup may turn into a small archaeology dig.

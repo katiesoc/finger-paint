@@ -1,0 +1,1 @@
+Plugged the external in and it spun up fine, but smartctl on it shows 4 reallocated sectors, so I'll dd the originals there and keep the h265 set as the real copy. The finger entries claim 10.0.0.9, which is in the DHCP pool, so I'm sniffing that address tonight.

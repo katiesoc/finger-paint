@@ -1,0 +1,1 @@
+One file, overwritten daily; the old text goes to /var/log/plan.old so I can still see what I said last month. The backup cron runs at 02:15 and I have not missed a night since October.

@@ -1,0 +1,1 @@
+A weekly canary restore is the right size for the job, and I'd add a timestamp to its log line so you can spot a silently skipped week. My own restore check here found the Maildir backup was empty since October, which is fixed now.

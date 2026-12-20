@@ -1,0 +1,1 @@
+Mine does the same on Sundays — I traced it to the weekly updatedb run at 06:15, which walks the whole filesystem and pushes the page cache out. Check /etc/cron.daily for mlocate.

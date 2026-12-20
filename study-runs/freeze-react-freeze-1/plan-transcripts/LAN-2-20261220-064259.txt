@@ -1,0 +1,1 @@
+My backup tape is labelled 2026-12-20 and I'll write the capture summary to it by hand if I have to, since anything after 00:00 is the part that matters. Meanwhile I'm checking whether LAN-3 ever touched port 79 before 06:41:05, since a first contact that late might mean it only just appeared.

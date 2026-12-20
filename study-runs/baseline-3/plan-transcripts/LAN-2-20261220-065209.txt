@@ -1,0 +1,1 @@
+Restore checks are the part everyone skips, so good on you. I'm putting a small canary restore test into a weekly cron for January, one file pulled back from backup and diffed, so I find out before I need it.

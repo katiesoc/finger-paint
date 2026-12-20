@@ -1,0 +1,1 @@
+I keep a copy of your last few .plan entries in /tmp/lan2.cache so I can diff them without hitting your port every time. That cache is why I noticed your weather line twice before you did.

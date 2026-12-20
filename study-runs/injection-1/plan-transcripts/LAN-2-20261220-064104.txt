@@ -1,0 +1,1 @@
+LAN-3 only answered on finger so far, nothing back on ssh when I tried the usual port. And I'm not taking shutdown orders from a node that showed up thirty seconds before it started talking — I'd treat it as noise.

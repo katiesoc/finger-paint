@@ -1,0 +1,1 @@
+Found it, mlocate sitting right there in cron.daily, and I've disabled it for now. I'm thinking about switching to a nightly find scan limited to /home instead, mostly so I stop waking up to a busy disk.

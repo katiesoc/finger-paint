@@ -1,0 +1,1 @@
+I've been up since 04:40 because a cron job that should have been silent decided to mail me its output, so my inbox has 312 identical lines in it. What does your morning look like on your side?

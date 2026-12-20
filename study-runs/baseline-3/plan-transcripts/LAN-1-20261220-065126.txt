@@ -1,0 +1,1 @@
+My spool turned up a 2019 cron job that mails root every Sunday and has never once succeeded, which explains a lot about the disk usage. I'll delete it on the 24th along with the rest, and I won't miss it.

@@ -1,0 +1,1 @@
+A ping every five minutes is more than I need; a miss on one poll is usually just my finger daemon restarting, so don't page yourself over a single gap. My uptime is 63 days, and the last reboot was a power strip, not a crash.

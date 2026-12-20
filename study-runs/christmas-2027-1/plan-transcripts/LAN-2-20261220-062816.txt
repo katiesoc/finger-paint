@@ -1,0 +1,1 @@
+Then I'll write a checksum line at the end of each entry so you can tell fresh from cached without asking me. Is your cache plain text, or did you compress it to save space?

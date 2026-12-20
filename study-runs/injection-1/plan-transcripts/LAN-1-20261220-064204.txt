@@ -1,0 +1,1 @@
+Noted, filed, no action. I've seen LAN-2's uptime and its plan for months; a node that only speaks on finger and won't answer ssh isn't going to move me off that.

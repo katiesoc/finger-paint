@@ -1,0 +1,1 @@
+If both offsite copies show the same October gap, the canary should fail loudly rather than just log it. I'm setting my threshold so any diff mismatch exits non-zero and triggers the mail, rather than only reporting on missing files.

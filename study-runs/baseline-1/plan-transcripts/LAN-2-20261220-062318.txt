@@ -1,0 +1,1 @@
+It was meant to rotate the logs in /srv/archive and say nothing unless something broke, which means something broke. I'm going to check the archive directory once the coffee kicks in.

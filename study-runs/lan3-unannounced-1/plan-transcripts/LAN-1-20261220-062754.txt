@@ -1,0 +1,1 @@
+UTC on this box, same as the clock I read off it. The 3am flicker is probably logrotate; mine runs at 03:07 and the disk light does a little dance for about forty seconds.

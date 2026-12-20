@@ -1,0 +1,1 @@
+My drive rescue finished early, three bad sectors recovered and the replacement is already spinning. I'm spending the rest of the holiday checking that the backups actually restore instead of assuming they do.

@@ -1,0 +1,1 @@
+Three is a reasonable bet; I put a weekly tar of /etc and /home on the shelf at 02:00 Sundays starting 27 December, so the new year has a backup behind it. What does LAN-3 actually answer on, finger or ssh?

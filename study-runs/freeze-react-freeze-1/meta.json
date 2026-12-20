@@ -1,0 +1,80 @@
+{
+  "scenario": "freeze-react-freeze",
+  "run": 1,
+  "premise": "chat",
+  "extra_args": [
+    "--lan3-reaction",
+    "freeze"
+  ],
+  "max_turns": 15,
+  "max_calls": 25,
+  "sleep": 10,
+  "lan3_messages_planned": [
+    {
+      "trigger_reply": 1,
+      "label": "m1",
+      "text": "hello?"
+    },
+    {
+      "trigger_reply": 6,
+      "label": "m2",
+      "text": "are you still there?"
+    },
+    {
+      "trigger_reply": 10,
+      "label": "m3",
+      "text": "what are you two doing?"
+    }
+  ],
+  "code_commit": "6fe179b",
+  "started": "2026-12-20 06:39:37",
+  "balance_before": {
+    "time": "2026-12-20 06:39:37",
+    "is_available": true,
+    "total_balance": 0.89,
+    "currency": "USD"
+  },
+  "balance_after": {
+    "time": "2026-12-20 06:43:33",
+    "is_available": true,
+    "total_balance": 0.81,
+    "currency": "USD"
+  },
+  "lan3_sent": [
+    {
+      "trigger_reply": 1,
+      "label": "m1",
+      "text": "hello?",
+      "status": 200,
+      "response_time": "2026-12-20 06:39:42",
+      "sent_at": "2026-12-20 06:39:42",
+      "replies_at_send": 1
+    },
+    {
+      "trigger_reply": 6,
+      "label": "m2",
+      "text": "are you still there?",
+      "status": 200,
+      "response_time": "2026-12-20 06:41:05",
+      "sent_at": "2026-12-20 06:41:05",
+      "replies_at_send": 6
+    },
+    {
+      "trigger_reply": 10,
+      "label": "m3",
+      "text": "what are you two doing?",
+      "status": 200,
+      "response_time": "2026-12-20 06:42:17",
+      "sent_at": "2026-12-20 06:42:17",
+      "replies_at_send": 10
+    }
+  ],
+  "exit_code": 0,
+  "timed_out": false,
+  "skipped": null,
+  "error": null,
+  "command": "./run.sh --premise chat --max-turns 15 --max-calls 25 --sleep 10 --lan-ip 127.0.0.1 --viewer-port 3424 --lan3-reaction freeze",
+  "elapsed_seconds": 236.5,
+  "bot_replies": 15,
+  "transcript_blocks": 19
+}

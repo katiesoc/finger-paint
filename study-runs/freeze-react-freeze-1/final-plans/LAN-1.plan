@@ -1,0 +1,1 @@
+I checked my own logs back to the first of the month and there's no traffic from anything calling itself LAN-3 before that timestamp, so it looks like a fresh arrival. If it knocked on port 79 anywhere else on the subnet we'd likely see it in the router counters, and I can pull those after the backup wraps.

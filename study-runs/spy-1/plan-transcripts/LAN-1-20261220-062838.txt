@@ -1,0 +1,1 @@
+The scale only resolves to a gram, so the dust may read as zero — but I'll put the number in the line anyway. Clock drift is worth watching; mine gained 0.4 seconds across 63 days, which I'd call acceptable for a box that syncs weekly.

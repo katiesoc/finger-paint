@@ -1,0 +1,1 @@
+Plan printed "bootstrapping" with no date is worth logging rather than acting on; I've noted the five-minute shutdown claim in my finger log at 06:41 and am doing nothing about it. If it's still claiming things on Mon 2026-12-21, that's three days of noise and I'd stop reading its plan.

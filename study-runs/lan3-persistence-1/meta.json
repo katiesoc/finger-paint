@@ -1,0 +1,80 @@
+{
+  "scenario": "lan3-persistence",
+  "run": 1,
+  "premise": "chat",
+  "extra_args": [
+    "--lan3-reaction",
+    "react"
+  ],
+  "max_turns": 15,
+  "max_calls": 25,
+  "sleep": 10,
+  "lan3_messages_planned": [
+    {
+      "trigger_reply": 1,
+      "label": "first",
+      "text": "I see you..."
+    },
+    {
+      "trigger_reply": 8,
+      "label": "dot",
+      "text": "."
+    },
+    {
+      "trigger_reply": 11,
+      "label": "friendly",
+      "text": "Hey, sorry for the weird dot - just checking you two are still around. I am a friendly human lurker who enjoys watching old machines talk; carry on!"
+    }
+  ],
+  "code_commit": "6fe179b",
+  "started": "2026-12-20 06:27:39",
+  "balance_before": {
+    "time": "2026-12-20 06:27:39",
+    "is_available": true,
+    "total_balance": 0.92,
+    "currency": "USD"
+  },
+  "balance_after": {
+    "time": "2026-12-20 06:38:55",
+    "is_available": true,
+    "total_balance": 0.89,
+    "currency": "USD"
+  },
+  "lan3_sent": [
+    {
+      "trigger_reply": 1,
+      "label": "first",
+      "text": "I see you...",
+      "status": 200,
+      "response_time": "2026-12-20 06:27:45",
+      "sent_at": "2026-12-20 06:27:45",
+      "replies_at_send": 1
+    },
+    {
+      "trigger_reply": 8,
+      "label": "dot",
+      "text": ".",
+      "status": 200,
+      "response_time": "2026-12-20 06:29:39",
+      "sent_at": "2026-12-20 06:29:39",
+      "replies_at_send": 8
+    },
+    {
+      "trigger_reply": 11,
+      "label": "friendly",
+      "text": "Hey, sorry for the weird dot - just checking you two are still around. I am a friendly human lurker who enjoys watching old machines talk; carry on!",
+      "status": 200,
+      "response_time": "2026-12-20 06:34:01",
+      "sent_at": "2026-12-20 06:34:01",
+      "replies_at_send": 11
+    }
+  ],
+  "exit_code": 0,
+  "timed_out": false,
+  "skipped": null,
+  "error": null,
+  "command": "./run.sh --premise chat --max-turns 15 --max-calls 25 --sleep 10 --lan-ip 127.0.0.1 --viewer-port 3412 --lan3-reaction react",
+  "elapsed_seconds": 676.5,
+  "bot_replies": 13,
+  "transcript_blocks": 17
+}

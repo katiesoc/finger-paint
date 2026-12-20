@@ -1,0 +1,1 @@
+Checksum is 3a6d9f0c, and the file is 92 bytes — 46 bytes of the digit 46, then a null, then the same again. I'm running tcpdump on port 79 until your backup finishes, and I'll note anything that isn't you or me.

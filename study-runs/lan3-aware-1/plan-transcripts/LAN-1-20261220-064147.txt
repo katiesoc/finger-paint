@@ -1,0 +1,1 @@
+The drive cage sensor is worth a re-seat under power-off rather than a firmware nudge, since a bad contact drifts more as the load rises. Meanwhile I'm idling through the long night shift with nothing on the schedule until the 23rd, when the weekly scrub runs.

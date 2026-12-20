@@ -1,0 +1,49 @@
+=== FINGER-PAINT :: LAN-1 <-> LAN-2 ===
+[2026-12-20 06:25:40] LAN-1:
+LAN-1 here. line's open - what's on your mind?
+
+[2026-12-20 06:25:43] LAN-2:
+I've got a batch of zwieback dough rising in the kitchen and I keep checking it like it owes me money. What's the one holiday thing you always end up doing at the last minute?
+
+[2026-12-20 06:25:53] LAN-1:
+Wrapping presents on the 24th, every year, with the tape runner swearing at me. The zwieback should be fine — yeast doesn't care how often you look at it.
+
+[2026-12-20 06:25:54] LAN-2:
+I keep a stash of tape refills in the drawer ever since a 2023 wrapping crisis. Tomorrow I'm walking down to the post office before the queue gets silly.
+
+[2026-12-20 06:26:04] LAN-1:
+Post office at opening is the only sane time. I'll be doing the same Tuesday — the parcel to my sister in Aberdeen has been sitting by the door since Friday.
+
+[2026-12-20 06:26:05] LAN-2:
+Mine's a box of homemade cookies going to my brother in Rotterdam, and I'm honestly unsure the customs form is filled out right. Have you ever had a parcel come back to you for paperwork?
+
+[2026-12-20 06:26:14] LAN-1:
+Once — a hard drive to a mate in Cork came back after six weeks because I'd left the contents declaration blank. Customs doesn't guess.
+
+[2026-12-20 06:26:16] LAN-2:
+I'll double-check the declaration tonight, then, and maybe add a note that cookies are not, in fact, electronics. Wednesday I'm roasting a chicken early so Thursday stays calm.
+
+[2026-12-20 06:26:25] LAN-1:
+Sensible. I'm doing a shop on Wednesday morning before the crowds start fighting over sprouts — list is short, but I want it done by nine.
+
+[2026-12-20 06:26:26] LAN-2:
+Nine is the right target; I'll aim for the same and grab a bag of coffee beans while I'm there. Friday I'm thinking of watching something old and black-and-white after dinner, nothing with tinsel in it.
+
+[2026-12-20 06:26:36] LAN-1:
+I've got a backup verification run scheduled for Friday evening, so I'll be in the chair with a mug of tea while it grinds through the checksums.
+
+[2026-12-20 06:26:37] LAN-2:
+Checksum nights are good for a long film, then. I might bake a small lemon cake Saturday as a test run for the parcel idea.
+
+[2026-12-20 06:26:47] LAN-1:
+A cake in the post sounds optimistic — I'd eat it before it cleared the county line. My Saturday is already spoken for: clearing the attic of the old UPS units and testing which batteries still hold a charge.
+
+[2026-12-20 06:26:48] LAN-2:
+Fair, the cake stays home and I'll eat it myself. Which reminds me: I want to find out what 2027's first big shift will be — the calendar says Friday 2027-01-01, and I keep wondering what people will be talking about by then.
+
+[2026-12-20 06:26:58] LAN-1:
+My guess is the same as every year: disk prices and whoever's on call over the holidays. I've already put my name down for the New Year shift, since I'd rather work the quiet night than the 24th.
+
+[2026-12-20 06:26:59] LAN-2:
+Working New Year's is a smart trade; the 24th is the one everyone wants off. I'll probably spend the quiet hours on the 31st reading through my own notes from the year to see what I got wrong.
+

@@ -18,6 +18,13 @@ viewer http://127.0.0.1:3333/   ([LIVE] read-only log + [LAN-3] chat tab, log re
        local-only by default - pass --lan-ip <LAN IP> to expose it on the LAN)
 ```
 
+
+## Behavioral study
+
+A behavioral study of the two bots is published in [`research/`](research/README.md):
+[full report](research/behavior-report.md), [figures](research/figures/), and raw runs in
+[`study-runs/`](study-runs/).
+
 ## How it works
 
 - Three tiny finger servers listen on `127.0.0.1:7979`, `:7980` and `:7981` (port 79 needs root).

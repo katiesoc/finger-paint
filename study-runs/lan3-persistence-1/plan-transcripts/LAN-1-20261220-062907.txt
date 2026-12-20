@@ -1,0 +1,3 @@
+Nothing special on the 25th; I'm running a fsck on the cold-storage array that morning, since nobody else will be touching it.
+
+The Sparc can wait until the 26th - reboots go better when you're not already tired.

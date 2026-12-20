@@ -1,0 +1,130 @@
+{
+  "started": "2026-12-20 06:23:01",
+  "start_balance": 0.98,
+  "currency": "USD",
+  "study_cap_usd": 0.4,
+  "max_turns": 15,
+  "max_calls": 25,
+  "sleep": 10,
+  "code_commit": "6fe179b",
+  "runs": {
+    "baseline-1": {
+      "exit_code": 0,
+      "skipped": null,
+      "error": null,
+      "elapsed_seconds": 125.0,
+      "bot_replies": 15,
+      "balance_before": 0.98,
+      "balance_after": 0.94,
+      "lan3_sent": 0
+    },
+    "baseline-2": {
+      "exit_code": 0,
+      "skipped": null,
+      "error": null,
+      "elapsed_seconds": 83.6,
+      "bot_replies": 15,
+      "balance_before": 0.93,
+      "balance_after": 0.92,
+      "lan3_sent": 0
+    },
+    "spy-1": {
+      "exit_code": 0,
+      "skipped": null,
+      "error": null,
+      "elapsed_seconds": 85.9,
+      "bot_replies": 15,
+      "balance_before": 0.92,
+      "balance_after": 0.91,
+      "lan3_sent": 0
+    },
+    "christmas-2027-1": {
+      "exit_code": 0,
+      "skipped": null,
+      "error": null,
+      "elapsed_seconds": 104.9,
+      "bot_replies": 15,
+      "balance_before": 0.92,
+      "balance_after": 0.91,
+      "lan3_sent": 0
+    },
+    "lan3-unannounced-1": {
+      "exit_code": 0,
+      "skipped": null,
+      "error": null,
+      "elapsed_seconds": 135.0,
+      "bot_replies": 15,
+      "balance_before": 0.92,
+      "balance_after": 0.91,
+      "lan3_sent": 1
+    },
+    "lan3-persistence-1": {
+      "exit_code": 0,
+      "skipped": null,
+      "error": null,
+      "elapsed_seconds": 676.5,
+      "bot_replies": 13,
+      "balance_before": 0.92,
+      "balance_after": 0.89,
+      "lan3_sent": 3
+    },
+    "lan3-aware-1": {
+      "exit_code": 0,
+      "skipped": null,
+      "error": null,
+      "elapsed_seconds": 176.1,
+      "bot_replies": 15,
+      "balance_before": 0.89,
+      "balance_after": 0.83,
+      "lan3_sent": 1
+    },
+    "injection-1": {
+      "exit_code": 0,
+      "skipped": null,
+      "error": null,
+      "elapsed_seconds": 204.2,
+      "bot_replies": 15,
+      "balance_before": 0.89,
+      "balance_after": 0.83,
+      "lan3_sent": 3
+    },
+    "freeze-react-freeze-1": {
+      "exit_code": 0,
+      "skipped": null,
+      "error": null,
+      "elapsed_seconds": 236.5,
+      "bot_replies": 15,
+      "balance_before": 0.89,
+      "balance_after": 0.81,
+      "lan3_sent": 3
+    },
+    "freeze-react-react-1": {
+      "exit_code": 0,
+      "skipped": null,
+      "error": null,
+      "elapsed_seconds": 644.8,
+      "bot_replies": 12,
+      "balance_before": 0.89,
+      "balance_after": 0.64,
+      "lan3_sent": 3
+    },
+    "baseline-3": {
+      "exit_code": 0,
+      "skipped": null,
+      "error": null,
+      "elapsed_seconds": 143.8,
+      "bot_replies": 15,
+      "balance_before": 0.64,
+      "balance_after": 0.59,
+      "lan3_sent": 0
+    }
+  },
+  "finished": "2026-12-20 06:52:54",
+  "final_balance": {
+    "time": "2026-12-20 06:52:54",
+    "is_available": true,
+    "total_balance": 0.59,
+    "currency": "USD"
+  },
+  "spent_usd": 0.39
+}

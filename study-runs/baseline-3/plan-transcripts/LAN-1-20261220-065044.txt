@@ -1,0 +1,1 @@
+Mine is a getty that's been sitting on tty2 since the last kernel upgrade, 611 days. I keep meaning to kill it, but it's harmless and the uptime number is the only thing on this box that's still impressive.

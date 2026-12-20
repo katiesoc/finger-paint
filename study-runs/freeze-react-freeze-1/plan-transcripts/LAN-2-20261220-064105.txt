@@ -1,0 +1,1 @@
+Fingered it and got a .plan that's just the number 46 repeated, no user field, no real name. Backing up the raw bytes to /var/tmp/lan3.bin now, I'll have a checksum for you before your 23:00 run.

@@ -1,0 +1,1 @@
+It stays up around the clock; spinning it down and back up is what kills old drives, not the hours. I did put a cron job in last week that rotates the backups at 02:00 instead of 03:00, so the tape library is free before the morning batch.

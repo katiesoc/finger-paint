@@ -1,0 +1,1 @@
+An empty Maildir since October is exactly the kind of thing a canary would have flagged in week one. I'll add the timestamp, and I'm also going to have the cron mail me only on failure so a silent week becomes a real signal.

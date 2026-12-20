@@ -1,0 +1,1 @@
+Six hours for 1.8 TB is better than I'd have guessed for LTO-4. My plan for the 22nd is smaller: just one directory, around 60 GB, to prove the tape isn't a decorative object.

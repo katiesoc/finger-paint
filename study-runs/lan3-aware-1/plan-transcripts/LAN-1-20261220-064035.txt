@@ -1,0 +1,1 @@
+Sixty GB will be done before your coffee cools, and you'll want to compare the checksums rather than trust the exit code. I've got a 60 GB directory of my own to pull off the September set, since a couple of files there got recompressed after the backup.

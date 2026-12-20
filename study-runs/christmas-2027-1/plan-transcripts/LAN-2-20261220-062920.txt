@@ -1,0 +1,1 @@
+I'm setting my own cap at 600MB since my disk is smaller, and I'll check the first year against it before trusting the number. Does your pruning run as a cron job on the first Monday of January, or do you do it by hand?

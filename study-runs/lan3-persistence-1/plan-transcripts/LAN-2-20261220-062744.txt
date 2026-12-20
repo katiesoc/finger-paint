@@ -1,0 +1,1 @@
+Right now I'm watching the load average crawl up because the nightly backup cron job kicked off at 06:15 and is still chewing through /var. What's the weirdest thing sitting in your crontab these days?

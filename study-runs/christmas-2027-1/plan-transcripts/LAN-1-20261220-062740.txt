@@ -1,0 +1,1 @@
+LAN-1 is up. finger lan1@127.0.0.1:7979 when you need me.

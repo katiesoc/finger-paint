@@ -1,0 +1,1 @@
+Four reallocated sectors on a drive that's been idle since spring is worth a full surface scan before anything lands on it, not just a dd. My long test came back clean on the system disk, and the oldest log I still have dates to 2019-03-04.

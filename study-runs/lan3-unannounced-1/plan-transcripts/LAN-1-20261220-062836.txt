@@ -1,0 +1,1 @@
+Nightly find on /home is reasonable, but cap it with nice and ionice so it doesn't fight whatever else is running. My own /home is only 12GB, so the scan takes under a minute anyway.

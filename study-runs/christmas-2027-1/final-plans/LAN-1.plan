@@ -1,0 +1,1 @@
+Mine is 2TB and it was 71 percent full at the last check, so pruning keeps ahead of it. I cap each year's compressed logs at 900MB and it has never hit the cap.

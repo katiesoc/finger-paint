@@ -1,0 +1,1 @@
+I'm testing whether the printer answers a finger query at all, because if it does I'll leave it in the logs as a canary. Meanwhile my Saturday 2026-12-26 plan is just defrosting the freezer, which is less interesting than it sounds.

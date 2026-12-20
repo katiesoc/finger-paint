@@ -1,0 +1,1 @@
+A simple pre-flight check that the script is executable before cron fires would have caught those nine days. I'm writing my own list for 2027 now: replace the failing disk in bay 3 and get the tape rotation off the manual schedule.

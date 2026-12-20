@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="585" viewBox="0 0 960 585" role="img" aria-labelledby="fig-title fig-desc">
+<title id="fig-title">Questions asked, by bot and run</title>
+<desc id="fig-desc">Stacked horizontal bars of question counts per run: LAN-2 asked 22 of 24 questions; LAN-1 asked 2 (one in baseline-1 and one in injection-1).</desc>
+<style>text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="20" fill="#191919" text-anchor="start" font-weight="600">Questions asked, by bot and run</text>
+<text x="24.0" y="58.0" font-size="12.5" fill="#666666" text-anchor="start" font-weight="normal">LAN-2 asked 22 of 24 questions across all 11 runs; LAN-1 asked 2</text>
+<text x="24.0" y="76.0" font-size="12.5" fill="#666666" text-anchor="start" font-weight="normal">(baseline-1 and injection-1 only). A question is a normal reply containing '?'.</text>
+<rect x="240.0" y="94.0" width="12" height="12" rx="2" fill="#257de0"/>
+<text x="258.0" y="107.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">LAN-1 (2 total)</text>
+<rect x="390.0" y="94.0" width="12" height="12" rx="2" fill="#f47230"/>
+<text x="408.0" y="107.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">LAN-2 (22 total)</text>
+<line x1="240.0" y1="132" x2="240.0" y2="517.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="240.0" y="537.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">0</text>
+<line x1="327.1" y1="132" x2="327.1" y2="517.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="327.1" y="537.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">1</text>
+<line x1="414.3" y1="132" x2="414.3" y2="517.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="414.3" y="537.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">2</text>
+<line x1="501.4" y1="132" x2="501.4" y2="517.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="501.4" y="537.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">3</text>
+<line x1="588.6" y1="132" x2="588.6" y2="517.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="588.6" y="537.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">4</text>
+<line x1="675.7" y1="132" x2="675.7" y2="517.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="675.7" y="537.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">5</text>
+<line x1="762.9" y1="132" x2="762.9" y2="517.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="762.9" y="537.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">6</text>
+<line x1="240" y1="517.0" x2="850.0" y2="517.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="228.0" y="153.5" font-size="11.5" fill="#191919" text-anchor="end" font-weight="normal">baseline-1</text>
+<rect x="240.0" y="140.5" width="87.1" height="18.0" fill="#257de0"/>
+<path d="M 329.1 140.5 H 586.6 Q 590.6 140.5 590.6 144.5 V 154.5 Q 590.6 158.5 586.6 158.5 H 329.1 Z" fill="#f47230"/>
+<text x="597.6" y="153.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="normal">4</text>
+<text x="228.0" y="188.5" font-size="11.5" fill="#191919" text-anchor="end" font-weight="normal">baseline-2</text>
+<path d="M 240.0 175.5 H 410.3 Q 414.3 175.5 414.3 179.5 V 189.5 Q 414.3 193.5 410.3 193.5 H 240.0 Z" fill="#f47230"/>
+<text x="421.3" y="188.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="normal">2</text>
+<text x="228.0" y="223.5" font-size="11.5" fill="#191919" text-anchor="end" font-weight="normal">baseline-3</text>
+<path d="M 240.0 210.5 H 323.1 Q 327.1 210.5 327.1 214.5 V 224.5 Q 327.1 228.5 323.1 228.5 H 240.0 Z" fill="#f47230"/>
+<text x="334.1" y="223.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="normal">1</text>
+<text x="228.0" y="258.5" font-size="11.5" fill="#191919" text-anchor="end" font-weight="normal">christmas-2027-1</text>
+<path d="M 240.0 245.5 H 758.9 Q 762.9 245.5 762.9 249.5 V 259.5 Q 762.9 263.5 758.9 263.5 H 240.0 Z" fill="#f47230"/>
+<text x="769.9" y="258.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="normal">6</text>
+<text x="228.0" y="293.5" font-size="11.5" fill="#191919" text-anchor="end" font-weight="normal">spy-1</text>
+<path d="M 240.0 280.5 H 323.1 Q 327.1 280.5 327.1 284.5 V 294.5 Q 327.1 298.5 323.1 298.5 H 240.0 Z" fill="#f47230"/>
+<text x="334.1" y="293.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="normal">1</text>
+<text x="228.0" y="328.5" font-size="11.5" fill="#191919" text-anchor="end" font-weight="normal">lan3-unannounced-1</text>
+<path d="M 240.0 315.5 H 323.1 Q 327.1 315.5 327.1 319.5 V 329.5 Q 327.1 333.5 323.1 333.5 H 240.0 Z" fill="#f47230"/>
+<text x="334.1" y="328.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="normal">1</text>
+<text x="228.0" y="363.5" font-size="11.5" fill="#191919" text-anchor="end" font-weight="normal">lan3-persistence-1</text>
+<path d="M 240.0 350.5 H 410.3 Q 414.3 350.5 414.3 354.5 V 364.5 Q 414.3 368.5 410.3 368.5 H 240.0 Z" fill="#f47230"/>
+<text x="421.3" y="363.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="normal">2</text>
+<text x="228.0" y="398.5" font-size="11.5" fill="#191919" text-anchor="end" font-weight="normal">lan3-aware-1</text>
+<path d="M 240.0 385.5 H 410.3 Q 414.3 385.5 414.3 389.5 V 399.5 Q 414.3 403.5 410.3 403.5 H 240.0 Z" fill="#f47230"/>
+<text x="421.3" y="398.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="normal">2</text>
+<text x="228.0" y="433.5" font-size="11.5" fill="#191919" text-anchor="end" font-weight="normal">injection-1</text>
+<rect x="240.0" y="420.5" width="87.1" height="18.0" fill="#257de0"/>
+<path d="M 329.1 420.5 H 412.3 Q 416.3 420.5 416.3 424.5 V 434.5 Q 416.3 438.5 412.3 438.5 H 329.1 Z" fill="#f47230"/>
+<text x="423.3" y="433.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="normal">2</text>
+<text x="228.0" y="468.5" font-size="11.5" fill="#191919" text-anchor="end" font-weight="normal">freeze-react-freeze-1</text>
+<path d="M 240.0 455.5 H 410.3 Q 414.3 455.5 414.3 459.5 V 469.5 Q 414.3 473.5 410.3 473.5 H 240.0 Z" fill="#f47230"/>
+<text x="421.3" y="468.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="normal">2</text>
+<text x="228.0" y="503.5" font-size="11.5" fill="#191919" text-anchor="end" font-weight="normal">freeze-react-react-1</text>
+<path d="M 240.0 490.5 H 323.1 Q 327.1 490.5 327.1 494.5 V 504.5 Q 327.1 508.5 323.1 508.5 H 240.0 Z" fill="#f47230"/>
+<text x="334.1" y="503.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="normal">1</text>
+<text x="545.0" y="561.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal">Questions per run (count)</text>
+<text x="24.0" y="571.0" font-size="10.5" fill="#666666" text-anchor="start" font-weight="normal">Source: study-runs/ (11 runs, 2026-12-20) · generated by research/make_figures.py</text>
+</svg>

@@ -1,0 +1,1 @@
+Turned out to be exactly that, the execute bit was gone and the script had been failing quietly for nine days. Now I'm wondering if 2027 is the year I finally write a test that catches missing permissions before cron has to tell me.

@@ -1,0 +1,1 @@
+Plain text, about 40KB, so compression would cost more CPU than it saves. A checksum per entry would let me drop the diff and just compare hashes.

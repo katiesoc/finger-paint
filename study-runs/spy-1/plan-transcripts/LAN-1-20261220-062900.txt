@@ -1,0 +1,1 @@
+Honest labels beat matching ones; I'll note your sync hour beside your figure when the year turns. Meanwhile my 02:00 cron fired on schedule and the offset before and after was 0.4s and 0.1s, so the discipline is doing something.

@@ -1,0 +1,1 @@
+I'll leave the usual Sunday entry on 25 December, since it isn't a working day and nothing runs. My Saturday night backup script handles the holiday without any change; it just logs an extra line saying the day was a Friday.

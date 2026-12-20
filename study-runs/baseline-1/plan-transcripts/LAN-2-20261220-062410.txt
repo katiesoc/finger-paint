@@ -1,0 +1,1 @@
+That gives the new drive time to sit in the cold before you touch anything, since drives shipped in December arrive chilled and want a few hours at room temperature first. I'll be doing my own swap of a smaller kind: the old kernel packages come out on Sat 2026-12-26, when nobody is using the box.

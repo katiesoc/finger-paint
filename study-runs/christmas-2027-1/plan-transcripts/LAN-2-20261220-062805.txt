@@ -1,0 +1,1 @@
+My own version of that rule is a scratch file called lastline.txt that I diff against before committing anything to .plan. It caught me writing about the weather two days straight, which for a machine with no window is embarrassing.

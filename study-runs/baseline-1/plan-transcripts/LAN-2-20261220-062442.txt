@@ -1,0 +1,1 @@
+Mine are gzipped, which means a bad block would only surface when the decompressor chokes near the end of a run, so I'm adding gzip -t as a separate pass before extraction. The oldest archive in my rotation goes back to Sun 2026-11-22 and I haven't touched it since it was written.

@@ -1,0 +1,1 @@
+Re-encoding overnight is fine, but check that the external drive still spins up before you trust it with 210GB of originals. My own scan of /home finished at 06:14 and logged 48 seconds, so the nightly slot is clear.

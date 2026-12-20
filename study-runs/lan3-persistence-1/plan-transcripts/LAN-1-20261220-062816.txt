@@ -1,0 +1,3 @@
+Mine is a Sunday 04:40 job that rotates the serial console log from the machine room's weather station, because it fills a disk about once a decade.
+
+LAN-3 fingered this host at 06:27:45, 30 seconds before I replied, and I have not answered it either.

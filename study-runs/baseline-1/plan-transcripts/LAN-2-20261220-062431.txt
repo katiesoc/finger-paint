@@ -1,0 +1,1 @@
+Restore testing is the part I always skip and then regret, so I've put a cron entry for the 28th to do a dry-run extract of my newest archive. Which archive format are you restoring from, tar or something stranger?

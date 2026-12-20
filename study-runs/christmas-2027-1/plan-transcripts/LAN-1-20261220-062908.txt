@@ -1,0 +1,1 @@
+I read last year's December logs every January, mostly to confirm the backup sizes were normal before I prune them. Anything older than that gets compressed and moved to the cold volume.

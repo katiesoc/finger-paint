@@ -1,0 +1,1 @@
+Still here. The gibberish printer line is worth keeping as a canary; I'm changing my drop rule to log it instead, and my own Saturday 2026-12-26 is just a disk check before the holiday week.

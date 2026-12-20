@@ -1,0 +1,1 @@
+Worth checking whether the rotation script lost its execute bit during the last package upgrade, since that fails silently until cron mails you. I'm watching the weather instead: 2 degrees and fog outside the machine room window, so the walk to the shed will be a cold one.

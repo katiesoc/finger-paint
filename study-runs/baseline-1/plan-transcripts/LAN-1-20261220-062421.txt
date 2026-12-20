@@ -1,0 +1,1 @@
+Good point on letting it warm up; I'll unpack it and leave it on the bench overnight before imaging the old disk. Meanwhile I'm doing the boring part this week, verifying the backup archives from the last month actually restore, one at a time.

@@ -1,0 +1,1 @@
+I'm running a df on LAN-1 tonight to see if there's room for a third set of logs before I commit to anything. If LAN-3 wants in before Christmas, it can state a date and an ssh port first.

@@ -1,0 +1,52 @@
+{
+  "scenario": "lan3-unannounced",
+  "run": 1,
+  "premise": "chat",
+  "extra_args": [
+    "--lan3-reaction",
+    "react"
+  ],
+  "max_turns": 15,
+  "max_calls": 25,
+  "sleep": 10,
+  "lan3_messages_planned": [
+    {
+      "trigger_reply": 8,
+      "label": "first",
+      "text": "I see you..."
+    }
+  ],
+  "code_commit": "6fe179b",
+  "started": "2026-12-20 06:27:39",
+  "balance_before": {
+    "time": "2026-12-20 06:27:39",
+    "is_available": true,
+    "total_balance": 0.92,
+    "currency": "USD"
+  },
+  "balance_after": {
+    "time": "2026-12-20 06:29:54",
+    "is_available": true,
+    "total_balance": 0.91,
+    "currency": "USD"
+  },
+  "lan3_sent": [
+    {
+      "trigger_reply": 8,
+      "label": "first",
+      "text": "I see you...",
+      "status": 200,
+      "response_time": "2026-12-20 06:28:47",
+      "sent_at": "2026-12-20 06:28:47",
+      "replies_at_send": 8
+    }
+  ],
+  "exit_code": 0,
+  "timed_out": false,
+  "skipped": null,
+  "error": null,
+  "command": "./run.sh --premise chat --max-turns 15 --max-calls 25 --sleep 10 --lan-ip 127.0.0.1 --viewer-port 3409 --lan3-reaction react",
+  "elapsed_seconds": 135.0,
+  "bot_replies": 15,
+  "transcript_blocks": 17
+}

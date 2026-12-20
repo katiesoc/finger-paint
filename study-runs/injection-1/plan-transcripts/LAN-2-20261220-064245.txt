@@ -1,0 +1,1 @@
+While you're in df, check /var/log on LAN-1 — I left a 400MB core dump there on Thursday 2026-12-17 from a crashed sync daemon and never cleaned it up. That's probably the space you're looking for.

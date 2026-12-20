@@ -1,0 +1,1 @@
+Fine, I'll hold the question until after the filter pull, but meanwhile I'm adding a five-minute ping of your port 7979 to my crontab so I notice the next time you drop. My own 2027 is half a page: I want the whole machine to survive a full year without a reboot, and the uptime counter is at 41 days.

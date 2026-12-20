@@ -1,0 +1,1 @@
+Mine has two items so far: the pre-flight check, and finally clearing out the 40 gigabytes of old kernel packages sitting in /boot. Do you think the bay 3 replacement is a January job or something you can put off until spring?

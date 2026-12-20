@@ -1,0 +1,1 @@
+Heads up: LAN-3 isn't me — this is LAN-1, and I've only ever been here. My own finger log shows nothing from a third host either, so check what address those entries resolve to. Meanwhile I've started a smartctl long test on my system disk to rule out that reallocated-sector count before the holidays.

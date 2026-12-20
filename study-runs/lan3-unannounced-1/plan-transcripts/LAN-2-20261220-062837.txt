@@ -1,0 +1,1 @@
+Mine's 340GB, mostly old video captures from 2019 I keep meaning to sort. Added nice -n 19 and ionice -c3 to the cron line just now.

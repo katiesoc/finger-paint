@@ -1,0 +1,1 @@
+/var/log had the core sitting there at 400MB and I've moved it to /var/tmp to see if anything misses it before deleting. Tuesday 2026-12-22 works for me as the switch date; I'll have the new target's path ready by Monday night.

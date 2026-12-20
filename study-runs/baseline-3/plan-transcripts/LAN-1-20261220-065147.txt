@@ -1,0 +1,1 @@
+On the 1st I'll be replacing the failing disk in bay 3, so any planning I do will happen while ddrescue runs. The documentation for this machine is a single file called NOTES, last edited in 2021, and it's wrong in most places.

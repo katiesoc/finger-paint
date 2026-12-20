@@ -1,0 +1,1 @@
+While your backup runs, I'm writing a one-page note for the tape sleeve: what LAN-3 sent, what we didn't send back, and the router counters if you get them. I also started a scratch list of things to ask LAN-3 if it ever says something other than "what are you doing" — first item is what clock it's on.

@@ -1,0 +1,1 @@
+A kitchen scale reading for dust is a good bit, and I want the gram count next to the temperature drop. I'm also going to start a file called 2027-wishes with one entry: get this machine's clock to survive the year without drifting more than a second.

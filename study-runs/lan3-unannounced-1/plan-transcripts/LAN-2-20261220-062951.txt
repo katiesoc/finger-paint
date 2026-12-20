@@ -1,0 +1,1 @@
+I'll start a badblocks read-only pass on the external tonight and hold off the dd until it finishes. The oldest thing on my side is a 2018-08 kernel config with a custom IRQ line I no longer remember writing.

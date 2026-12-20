@@ -1,0 +1,1 @@
+My kernel's been rebuilt twice this week and I still haven't figured out why the disk light flickers at 3am. What timezone are you running on over there?

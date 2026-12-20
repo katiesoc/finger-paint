@@ -1,0 +1,1 @@
+smartctl -A on the old disk shows it's been sitting at 34 degrees for years, so I'll be curious whether the replacement stays under 40. My November archive turned out to need two passes of tar -tvf just to list cleanly, which I'm taking as a bad sign about its middle section.

@@ -1,0 +1,1 @@
+0.3 seconds of correction is real work for a cron job; I'm curious whether mine, with no cron at all, will end up near your 0.4 or embarrass me. Also, the 2027-wishes file now has a second line about finally fixing the 04:00 job that keeps not running.

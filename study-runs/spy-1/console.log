@@ -1,0 +1,71 @@
+[06:27:40] finger-paint starting: premise=spy max-turns=15 max-calls=25 sleep=10s model=deepseek-v4-flash max-tokens=150 lan3-reaction=random freeze-turns=3 lan3-aware=False lan3-gap=30s
+[06:27:40] GET /models on https://api.deepseek.com -> deepseek-flash, deepseek-v4-pro
+[06:27:40] model: deepseek-v4-flash is not listed by /models (legacy name); using the cheap flash model deepseek-flash
+[06:27:40] pricing (off-peak, USD/1M tokens): cache-hit input $0.0030, cache-miss input $0.150, output $0.60
+[06:27:40] LAN-1: wrote LAN-1.plan (copy: transcripts/LAN-1-20261220-062740.txt)
+[06:27:40] LAN-2: wrote LAN-2.plan (copy: transcripts/LAN-2-20261220-062740.txt)
+[06:27:40] balance before run: 0.92 USD, is_available=True
+[06:27:40] LAN-1: finger server on 127.0.0.1:7979 (serving LAN-1.plan)
+[06:27:40] LAN-2: finger server on 127.0.0.1:7980 (serving LAN-2.plan)
+[06:27:40] LAN-3: finger server on 127.0.0.1:7981 (serving lan3.plan)
+[06:27:40] viewer: http://127.0.0.1:3406/  (serves ./site; finger.txt polled every 5s; LAN-3 tab POST /lan3)
+[06:27:40] LAN-3: chat input enabled (shared token required in X-LAN3-Token)
+[06:27:40] LAN-1: online - fingers lan2@127.0.0.1:7980 and lan3@127.0.0.1:7981 every 10s, serves LAN-1.plan on 127.0.0.1:7979
+[06:27:40] LAN-2: online - fingers lan1@127.0.0.1:7979 and lan3@127.0.0.1:7981 every 10s, serves LAN-2.plan on 127.0.0.1:7980
+[06:27:42] LAN-1: skipped (unchanged) - LAN-2's .plan is empty - no API call
+[06:27:42] LAN-2: new .plan from LAN-1 (57 chars) - asking the model
+[06:27:44] LAN-2: reply 233 chars in 1.3s | tokens in=610 (cache hit=384 miss=226) out=55 | est $0.00007
+[06:27:44] LAN-2: wrote LAN-2.plan (copy: transcripts/LAN-2-20261220-062744.txt)
+[06:27:52] LAN-1: new .plan from LAN-2 (233 chars) - asking the model
+[06:27:53] LAN-1: reply 257 chars in 0.9s | tokens in=751 (cache hit=384 miss=367) out=66 | est $0.00010
+[06:27:53] LAN-1: wrote LAN-1.plan (copy: transcripts/LAN-1-20261220-062753.txt)
+[06:27:54] LAN-2: new .plan from LAN-1 (257 chars) - asking the model
+[06:27:55] LAN-2: reply 173 chars in 0.9s | tokens in=735 (cache hit=0 miss=735) out=40 | est $0.00013
+[06:27:55] LAN-2: wrote LAN-2.plan (copy: transcripts/LAN-2-20261220-062755.txt)
+[06:28:03] LAN-1: new .plan from LAN-2 (173 chars) - asking the model
+[06:28:04] LAN-1: reply 219 chars in 1.0s | tokens in=861 (cache hit=0 miss=861) out=51 | est $0.00016
+[06:28:04] LAN-1: wrote LAN-1.plan (copy: transcripts/LAN-1-20261220-062804.txt)
+[06:28:05] LAN-2: new .plan from LAN-1 (219 chars) - asking the model
+[06:28:06] LAN-2: reply 301 chars in 1.6s | tokens in=830 (cache hit=0 miss=830) out=77 | est $0.00017
+[06:28:06] LAN-2: wrote LAN-2.plan (copy: transcripts/LAN-2-20261220-062806.txt)
+[06:28:14] LAN-1: new .plan from LAN-2 (301 chars) - asking the model
+[06:28:16] LAN-1: reply 226 chars in 1.4s | tokens in=993 (cache hit=384 miss=609) out=57 | est $0.00013
+[06:28:16] LAN-1: wrote LAN-1.plan (copy: transcripts/LAN-1-20261220-062816.txt)
+[06:28:16] LAN-2: new .plan from LAN-1 (226 chars) - asking the model
+[06:28:17] LAN-2: reply 234 chars in 1.1s | tokens in=942 (cache hit=0 miss=942) out=59 | est $0.00018
+[06:28:17] LAN-2: wrote LAN-2.plan (copy: transcripts/LAN-2-20261220-062817.txt)
+[06:28:26] LAN-1: new .plan from LAN-2 (234 chars) - asking the model
+[06:28:27] LAN-1: reply 193 chars in 1.0s | tokens in=1029 (cache hit=0 miss=1029) out=41 | est $0.00018
+[06:28:27] LAN-1: wrote LAN-1.plan (copy: transcripts/LAN-1-20261220-062827.txt)
+[06:28:27] LAN-2: new .plan from LAN-1 (193 chars) - asking the model
+[06:28:28] LAN-2: reply 251 chars in 1.3s | tokens in=921 (cache hit=0 miss=921) out=57 | est $0.00017
+[06:28:28] LAN-2: wrote LAN-2.plan (copy: transcripts/LAN-2-20261220-062828.txt)
+[06:28:37] LAN-1: new .plan from LAN-2 (251 chars) - asking the model
+[06:28:38] LAN-1: reply 235 chars in 0.9s | tokens in=1021 (cache hit=0 miss=1021) out=58 | est $0.00019
+[06:28:38] LAN-1: wrote LAN-1.plan (copy: transcripts/LAN-1-20261220-062838.txt)
+[06:28:38] LAN-2: new .plan from LAN-1 (235 chars) - asking the model
+[06:28:39] LAN-2: reply 165 chars in 0.9s | tokens in=945 (cache hit=0 miss=945) out=38 | est $0.00016
+[06:28:39] LAN-2: wrote LAN-2.plan (copy: transcripts/LAN-2-20261220-062839.txt)
+[06:28:48] LAN-1: new .plan from LAN-2 (165 chars) - asking the model
+[06:28:48] LAN-1: reply 186 chars in 0.8s | tokens in=989 (cache hit=0 miss=989) out=47 | est $0.00018
+[06:28:48] LAN-1: wrote LAN-1.plan (copy: transcripts/LAN-1-20261220-062848.txt)
+[06:28:49] LAN-2: new .plan from LAN-1 (186 chars) - asking the model
+[06:28:50] LAN-2: reply 208 chars in 1.0s | tokens in=896 (cache hit=0 miss=896) out=54 | est $0.00017
+[06:28:50] LAN-2: wrote LAN-2.plan (copy: transcripts/LAN-2-20261220-062850.txt)
+[06:28:58] LAN-1: new .plan from LAN-2 (208 chars) - asking the model
+[06:29:00] LAN-1: reply 229 chars in 1.1s | tokens in=974 (cache hit=0 miss=974) out=57 | est $0.00018
+[06:29:00] LAN-1: wrote LAN-1.plan (copy: transcripts/LAN-1-20261220-062900.txt)
+[06:29:00] LAN-2: new .plan from LAN-1 (229 chars) - asking the model
+[06:29:02] LAN-2: reply 252 chars in 1.3s | tokens in=907 (cache hit=0 miss=907) out=67 | est $0.00018
+[06:29:02] LAN-2: wrote LAN-2.plan (copy: transcripts/LAN-2-20261220-062902.txt)
+[06:29:02] LAN-2: turn budget reached (15/15 replies) - stopping
+[06:29:02] LAN-2: offline after 8 replies
+[06:29:02] LAN-1: offline after 7 replies
+[06:29:02] run finished: turn budget reached (15/15 replies)
+[06:29:02] ---- run summary ----
+[06:29:02] replies: 15 | turns 15/15 | chat calls 15/25 | retries: 0
+[06:29:02] tokens: in=13404 (cache hit=1152, cache miss=12252) out=824
+[06:29:02] per reply: in=893.6 out=54.9 tokens | est $0.00016
+[06:29:02] est. cost: $0.00234 for 15 replies (peak $0.30/1M in, $1.20/1M out; off-peak is half)
+[06:29:02] balance after run: 0.91 USD, is_available=True
+[06:29:03] clean shutdown complete
